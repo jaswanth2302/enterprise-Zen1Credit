@@ -1,0 +1,86 @@
+/* Landing Page Specific Styles */
+.landing-hero {
+    padding: var(--space-16) 0;
+    text-align: center;
+    background: linear-gradient(to bottom, var(--bg-app) 0%, #edf2f7 100%);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: var(--space-6);
+    letter-spacing: -0.03em;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin: 0 auto var(--space-8);
+}
+
+.trust-badge-row {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-8);
+    margin-top: var(--space-12);
+    flex-wrap: wrap;
+}
+
+.trust-badge {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.section-process {
+    padding: var(--space-16) 0;
+    background-color: var(--bg-surface);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.25rem;
+    margin-bottom: var(--space-12);
+    color: var(--color-primary);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-8);
+}
+
+.process-step {
+    position: relative;
+    padding: var(--space-6);
+    border-left: 2px solid var(--border-subtle);
+}
+
+.process-number {
+    color: var(--color-accent);
+    font-weight: 700;
+    margin-bottom: var(--space-2);
+    display: block;
+}
+
+.cta-banner {
+    background-color: var(--color-primary);
+    color: var(--text-inverse);
+    padding: var(--space-12) 0;
+    text-align: center;
+}
+
+.nav-header {
+    padding: var(--space-4) 0;
+    border-bottom: 1px solid var(--border-subtle);
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}

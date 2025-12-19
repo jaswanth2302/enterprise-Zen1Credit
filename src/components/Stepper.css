@@ -1,0 +1,81 @@
+.stepper-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-8);
+    position: relative;
+}
+
+.stepper-item {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    position: relative;
+}
+
+.stepper-item:first-child {
+    flex: 0;
+}
+
+.stepper-line {
+    flex: 1;
+    height: 2px;
+    background-color: var(--border-subtle);
+    margin: 0 var(--space-2);
+    transition: background-color var(--transition-normal);
+}
+
+.stepper-line.active {
+    background-color: var(--color-primary);
+}
+
+.stepper-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    position: relative;
+    z-index: 1;
+}
+
+.stepper-circle {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--bg-surface);
+    border: 2px solid var(--border-subtle);
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.875rem;
+    transition: all var(--transition-normal);
+}
+
+.stepper-circle.current {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background-color: var(--bg-subtle);
+}
+
+.stepper-circle.completed {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--text-inverse);
+}
+
+.stepper-label {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+    position: absolute;
+    top: 100%;
+    width: max-content;
+    margin-top: var(--space-2);
+}
+
+.stepper-label.active {
+    color: var(--color-primary);
+    font-weight: 600;
+}

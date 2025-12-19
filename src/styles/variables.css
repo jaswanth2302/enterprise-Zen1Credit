@@ -1,0 +1,57 @@
+:root {
+  /* Brand Colors - Calm, Premium, Financial */
+  --color-primary: #0f172a; /* Slate 900 - Deep, confident */
+  --color-primary-light: #334155; /* Slate 700 */
+  --color-accent: #2563eb; /* Royal Blue - Subtle pop, trustworthy */
+  
+  /* Neutral Palette */
+  --bg-app: #f8f9fa; /* Off-white background */
+  --bg-surface: #ffffff; /* Card/Surface background */
+  --bg-subtle: #f1f5f9; /* Slate 100 - Hover states */
+  
+  /* Text Colors */
+  --text-primary: #1e293b; /* Slate 800 - High contrast */
+  --text-secondary: #64748b; /* Slate 500 - Medium contrast */
+  --text-tertiary: #94a3b8; /* Slate 400 - Low contrast */
+  --text-inverse: #ffffff; 
+
+  /* Borders */
+  --border-subtle: #e2e8f0; /* Slate 200 */
+  --border-focus: #94a3b8; /* Slate 400 */
+
+  /* Status Colors */
+  --status-success-bg: #dcfce7;
+  --status-success-text: #166534;
+  --status-warning-bg: #fef3c7;
+  --status-warning-text: #92400e;
+  --status-error-bg: #fee2e2;
+  --status-error-text: #991b1b;
+  --status-info-bg: #e0f2fe;
+  --status-info-text: #075985;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* Shadows - Soft, diffused */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms ease;
+}
